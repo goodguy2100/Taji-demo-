@@ -1,0 +1,6 @@
+{
+  "name": "Taji Refined Vitality",
+  "description": "An elegant showcase of Taji's refined water, artisanal cakes, and traditional cuisines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
